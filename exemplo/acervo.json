@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Tacacá",
+    "region": "North",
+    "decade": 1970,
+    "source": "Belém market notebooks",
+    "ingredients": [
+      "tucupi",
+      "jambu",
+      "shrimp"
+    ],
+    "preservation": "oral recipe",
+    "rarity": 5
+  },
+  {
+    "name": "Acarajé",
+    "region": "Northeast",
+    "decade": 1960,
+    "source": "Salvador street vendors",
+    "ingredients": [
+      "black-eyed peas",
+      "dendê oil",
+      "shrimp"
+    ],
+    "preservation": "ritual practice",
+    "rarity": 4
+  },
+  {
+    "name": "Baião de dois",
+    "region": "Northeast",
+    "decade": 1950,
+    "source": "Ceará farm ledgers",
+    "ingredients": [
+      "rice",
+      "beans",
+      "queijo coalho"
+    ],
+    "preservation": "family notebook",
+    "rarity": 3
+  },
+  {
+    "name": "Pequi rice",
+    "region": "Central-West",
+    "decade": 1980,
+    "source": "Goiás harvest diaries",
+    "ingredients": [
+      "pequi",
+      "rice",
+      "chicken"
+    ],
+    "preservation": "oral recipe",
+    "rarity": 4
+  },
+  {
+    "name": "Feijoada completa",
+    "region": "Southeast",
+    "decade": 1940,
+    "source": "Rio boarding-house menus",
+    "ingredients": [
+      "black beans",
+      "pork",
+      "orange"
+    ],
+    "preservation": "printed menu",
+    "rarity": 3
+  },
+  {
+    "name": "Barreado",
+    "region": "South",
+    "decade": 1960,
+    "source": "Paraná coast clay-pot notes",
+    "ingredients": [
+      "beef",
+      "cassava flour",
+      "banana"
+    ],
+    "preservation": "clay-pot technique",
+    "rarity": 5
+  },
+  {
+    "name": "Chimarrão circle",
+    "region": "South",
+    "decade": 1930,
+    "source": "Gaúcho ranch letters",
+    "ingredients": [
+      "erva-mate",
+      "hot water"
+    ],
+    "preservation": "social ritual",
+    "rarity": 2
+  },
+  {
+    "name": "Moqueca capixaba",
+    "region": "Southeast",
+    "decade": 1970,
+    "source": "Vitória fishing families",
+    "ingredients": [
+      "fish",
+      "tomato",
+      "coriander"
+    ],
+    "preservation": "clay-pot technique",
+    "rarity": 4
+  }
+]
