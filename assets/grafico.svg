@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" font-family="sans-serif">
+<rect width="800" height="420" fill="#1c0a0a"/>
+<text x="40" y="48" font-size="26" fill="#fff7ed">ARA 1360 — dishes per region</text>
+<text x="40" y="104" font-size="16" fill="#fed7aa">Central-West</text>
+<rect x="40" y="112" width="260" height="22" rx="11" fill="#ef4444"/>
+<text x="312" y="129" font-size="16" fill="#fff7ed">1</text>
+<text x="40" y="166" font-size="16" fill="#fed7aa">North</text>
+<rect x="40" y="174" width="260" height="22" rx="11" fill="#f59e0b"/>
+<text x="312" y="191" font-size="16" fill="#fff7ed">1</text>
+<text x="40" y="228" font-size="16" fill="#fed7aa">Northeast</text>
+<rect x="40" y="236" width="520" height="22" rx="11" fill="#ef4444"/>
+<text x="572" y="253" font-size="16" fill="#fff7ed">2</text>
+<text x="40" y="290" font-size="16" fill="#fed7aa">South</text>
+<rect x="40" y="298" width="520" height="22" rx="11" fill="#f59e0b"/>
+<text x="572" y="315" font-size="16" fill="#fff7ed">2</text>
+<text x="40" y="352" font-size="16" fill="#fed7aa">Southeast</text>
+<rect x="40" y="360" width="520" height="22" rx="11" fill="#ef4444"/>
+<text x="572" y="377" font-size="16" fill="#fff7ed">2</text>
+</svg>
